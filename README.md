@@ -107,45 +107,39 @@ Now supporting php7.4-8.x.
 
 > ⚠️ GetSimple v3.3.16 or newer required.
 > 
-> Always create a backup to protect against the unexpected!
+> Always create a backup to protect against the unexpected!  
+If you have renamed the default `/admin/` folder, this needs to be reverted back before applying this update. (After you have applied the update, you may again personalize this.)
 
-- Overwrite existing files.
-- If you have renamed the default `/admin/` folder, this needs to be reverted back before applying this update. 
-After you have applied the update, you may again personalize this.
-- Update your existing `gsconfig.php` with the following:
+**1.** In the **[ 🛟 Support ]** tab within the admin, visit the **Update CE** plugin from the side-menu and follow instructions.  
+- If you do not have this plugin, it is available from the plugins repo.  
 
-Add New:
-```
-# Login Page Default Language;
-$LANG = 'en_US'; // es_ES, pl_PL, de_DE, uk_UK, etc.
+> Alternativly, you can download the full [Update](https://github.com/GetSimpleCMS-CE/update-GetSimpleCMS-CE) package and extract, overwriting existing files.
 
-# Sort admin page list by title or menu
-define('GSSORTPAGELISTBY','menu');
+**2.** After updating, you may need to Activate the following **[ :electric_plug: Plugins ]**:
+- :electric_plug: Massive Admin Theme [🔗](https://github.com/GetSimpleCMS-CE-plugins/plugin-Massive_Admin_Theme/wiki)
 
-# Set CodeMirror Theme (blackboard or default)
-define('GSCMTHEME','blackboard');
-```
+or
+- :electric_plug: SimplePress Admin Theme [🔗](https://github.com/GetSimpleCMS-CE-plugins/plugin-SimplePress/wiki)
 
-Replace section:
-```
-# WYSIWYG toolbars (advanced, basic or [custom config]) 
-# define('GSEDITORTOOL', 'advanced');
+and
+- :electric_plug: Dashboard [🔗](https://github.com/GetSimpleCMS-CE-plugins/plugin-Dashboard/wiki)
+- :electric_plug: GS Config GUI [🔗](https://github.com/GetSimpleCMS-CE-plugins/plugin-GS_Config_GUI/wiki)
+- :electric_plug: Update CE [🔗](https://github.com/GetSimpleCMS-CE-plugins/plugin-UpdateCE/wiki)
 
-# WYSIWYG Editor Options
-# define('GSEDITOROPTIONS', '');
-```
-With updated:
-```
-# WYSIWYG toolbars (advanced, basic, advanced, island, CEbar or [custom config])
-define('GSEDITORTOOL', "CEbar");
+**3.** After activating, visit the **(GS Config GUI <img width="18" height="18" alt="gui" src="https://github.com/user-attachments/assets/ca82a560-a7fe-42d5-b23e-9b0bfcc485da" />
+)** settings page, found in the **[ ⚙️ Settings ]** tab, sidebar menu.     
 
-# WYSIWYG Editor Options
-define('GSEDITOROPTIONS', '
-extraPlugins:"fontawesome5,youtube,codemirror,cmsgrid,colorbutton,oembed,simplebutton,spacingsliders",
-disableNativeSpellChecker : false,
-forcePasteAsPlainText : true
-');
-```
+- In the **_Editor_** section:
+
+> + Activate **GSEDITORTOOL** Editor Toolbar, if not already activated.  
+> + Activate **GSEDITOROPTIONS** Editor Options, if not already activated.  
+> If the [textarea] is blank, click the "Restor defaults" option.  
+> + Scroll to bottom of page and click the **Save Changes** button.  
+
+#### :tada: Congratulations, update complete!
+
+> It is reccomended that you check for plugin updates to maintain PHP compatibility, security, bug fixes, and new features.
+
 
 <hr><hr>
 
