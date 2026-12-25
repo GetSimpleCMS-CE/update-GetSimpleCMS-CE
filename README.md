@@ -50,6 +50,35 @@ Now supporting php7.4-8.x.
 
 ## What's New ⭐
 
+## v3.3.23.2
+
+### Updates:
+
+- Plugin - SimplePress
+
+### Security & Hotfixes:
+
+- sanitize_svg()
+- Reflected XSS in admin/pages.php
+
+
+## v3.3.23.1
+
+### Updates:
+
+- Plugin - Dashboard (refactor, security enhancements).
+
+### Fixes:
+
+- Fix: filebrowser.php (refactor).
+
+### Security & Hotfixes:
+
+- setup.php remains executable after installation
+- Unauthenticated remote code execution via Dashboard module installer
+
+## v3.3.23 
+
 ### New:
 
 - [SimplePress](https://github.com/GetSimpleCMS-CE-plugins/plugin-SimplePress/wiki) Plugin: WordPress-inspired administration theme, dashboard and secure admin toolkit.
